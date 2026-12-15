@@ -24,9 +24,9 @@ A lightweight Windows program for randomly calling students in class, plus a com
 
 ## Download
 
-The ready-to-run Windows executables are available in **[Releases](https://github.com/yourname/RandCall/releases/latest)**.
+The ready-to-run Windows executables are available in **[Releases](https://github.com/cnruster/random_call/releases/tag/v3.0)**.
 
-可直接运行的 Windows 可执行文件请从 **[Releases](https://github.com/yourname/RandCall/releases/latest)** 下载。
+可直接运行的 Windows 可执行文件请从 **[Releases](https://github.com/cnruster/random_call/releases/tag/v3.0)** 下载。
 
 ## Repository Contents
 
